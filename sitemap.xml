@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://chesstimony.com/fr/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chesstimony.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://chesstimony.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chesstimony.com/" />
+  </url>
+  <url>
+    <loc>https://chesstimony.com/en/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chesstimony.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://chesstimony.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chesstimony.com/" />
+  </url>
+  <url>
+    <loc>https://chesstimony.com/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chesstimony.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://chesstimony.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chesstimony.com/" />
+  </url>
+  <url>
+    <loc>https://chesstimony.com/fr/a-propos/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chesstimony.com/fr/a-propos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://chesstimony.com/en/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chesstimony.com/en/about/" />
+  </url>
+  <url>
+    <loc>https://chesstimony.com/en/about/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chesstimony.com/fr/a-propos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://chesstimony.com/en/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chesstimony.com/en/about/" />
+  </url>
+  <url>
+    <loc>https://chesstimony.com/fr/faq/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chesstimony.com/fr/faq/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://chesstimony.com/en/faq/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chesstimony.com/en/faq/" />
+  </url>
+  <url>
+    <loc>https://chesstimony.com/en/faq/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chesstimony.com/fr/faq/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://chesstimony.com/en/faq/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chesstimony.com/en/faq/" />
+  </url>
+</urlset>
